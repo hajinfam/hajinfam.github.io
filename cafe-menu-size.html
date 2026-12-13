@@ -14,8 +14,28 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 .go{display:block;text-align:center;background:#03c75a;color:#fff;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;margin:28px 0}
 .note{font-size:12px;color:#888}
 </style>
+<style>
+.itda-hd{border-bottom:1px solid #eee;background:#fff;position:sticky;top:0;z-index:9;margin:-20px -20px 24px}
+.itda-hd-in{max-width:720px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.itda-hd-logo img{width:210px;height:auto;margin:0;border-radius:0;display:block}
+.itda-hd nav{display:flex;gap:14px;align-items:center;font-size:14px;white-space:nowrap}
+.itda-hd nav a{color:#333;text-decoration:none;font-weight:600}
+.itda-hd nav a.itda-hd-go{background:#e6007e;color:#fff;padding:7px 12px;border-radius:18px}
+.itda-ft{margin:48px -20px -20px;background:#1f2230;color:#c9cbd6}
+.itda-ft-in{max-width:720px;margin:0 auto;padding:30px 20px 34px;font-size:13.5px;line-height:1.7}
+.itda-ft-in img{width:140px;height:auto;margin:0 0 10px;border-radius:0;background:#fff;padding:6px 10px;border-radius:8px}
+.itda-ft-msg{color:#fff;font-size:15px;margin:4px 0 14px}
+.itda-ft-links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.itda-ft-links a{color:#fff;text-decoration:none;border:1px solid #4a4e63;border-radius:16px;padding:5px 12px}
+.itda-ft-cs,.itda-ft-biz{margin:2px 0;color:#9a9db0;font-size:12.5px}
+@media(max-width:420px){.itda-hd-logo img{width:140px}.itda-hd nav{gap:8px;font-size:13px}}
+.itda-steps img{aspect-ratio:750/720;object-fit:cover}
+</style>
 </head>
 <body>
+<header class="itda-hd"><div class="itda-hd-in"><a href="./" class="itda-hd-logo"><img src="itda-print-logo-header.png" alt="잇다 프린트 - 생각한 디자인을, 인쇄물로." width="200" height="45"></a>
+<nav><a href="./">인쇄 노트</a><a href="https://smartstore.naver.com/itdaprint" class="itda-hd-go">스마트스토어</a></nav></div></header>
+
 <h1>카페 메뉴판 크기, 벽에 붙일 판은 메뉴 줄 수로 고릅니다</h1>
 
 <p>카페 메뉴판을 새로 만들 때 가장 먼저 막히는 게 크기입니다. 벽에 붙이거나 거는 폼보드 메뉴판이라면, <b>메뉴가 몇 줄인지</b>와 <b>붙일 벽의 폭</b> 두 가지만 보면 됩니다.</p>
@@ -50,7 +70,6 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 
 
 <section class="itda-make">
-  <img loading="lazy" class="itda-logo" src="itda-print-logo.svg" alt="잇다 프린트 로고">
   <h2>잇다 프린트는 AI가 디자인합니다</h2>
   <p class="itda-lead">문구와 원하는 느낌을 적으면 <b>잇다의 AI가 바로 시안을 만듭니다.</b> 아래는 실제 작업 화면입니다(예: 팔순 현수막).</p>
   <div class="itda-steps">
@@ -76,5 +95,12 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 </style>
 
 <p class="note">예시 시안의 상호·가격은 가상입니다.</p>
+<footer class="itda-ft"><div class="itda-ft-in">
+<img src="itda-print-logo-header.png" alt="잇다 프린트" width="160" height="36">
+<p class="itda-ft-msg">원하는 문구와 느낌을 적으면 AI가 디자인하고, 인쇄소가 확인해 제작합니다.</p>
+<div class="itda-ft-links"><a href="./">인쇄 노트 전체 글</a><a href="https://smartstore.naver.com/itdaprint">스마트스토어</a><a href="https://pf.kakao.com/_xeIVeX/chat">카카오톡 상담</a></div>
+<p class="itda-ft-cs">고객센터 070-8080-5991 (평일 오전 9시 ~ 오후 6시) · 카카오톡 상담 매일 9시 ~ 21시</p>
+<p class="itda-ft-biz">잇다 프린트 · 운영 삼성인쇄.광고기획 · 글 속 시안은 잇다의 AI가 만든 예시입니다.</p>
+</div></footer>
 </body>
 </html>
